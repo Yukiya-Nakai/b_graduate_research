@@ -1,0 +1,724 @@
+[
+  {
+    "question_id": "2wiki_parallel_aa9f52f7087711ebbd67ac1f6bf848b6",
+    "source": "2WikiMultiHopQA",
+    "topology_type": "parallel",
+    "sub_topology": "comparison",
+    "lang": "en",
+    "question": "Who is older, Juan Cruz Real or Miguel Augusto Prince?",
+    "gold_answer": "Miguel Augusto Prince",
+    "gold_answer_aliases": [
+      "Miguel Augusto Prince"
+    ],
+    "gold_doc_titles": [
+      "Juan Cruz Real",
+      "Miguel Augusto Prince"
+    ],
+    "gold_decomposition": [
+      [
+        "Juan Cruz Real",
+        "date of birth",
+        "October 8, 1976"
+      ],
+      [
+        "Miguel Augusto Prince",
+        "date of birth",
+        "30 July 1957"
+      ]
+    ]
+  },
+  {
+    "question_id": "2wiki_parallel_f0adb205085611ebbd59ac1f6bf848b6",
+    "source": "2WikiMultiHopQA",
+    "topology_type": "parallel",
+    "sub_topology": "comparison",
+    "lang": "en",
+    "question": "Who was born later, Gianantonio Capizucchi or Bersvend Martinussen Røkkum?",
+    "gold_answer": "Bersvend Martinussen Røkkum",
+    "gold_answer_aliases": [
+      "Bersvend Martinussen Røkkum"
+    ],
+    "gold_doc_titles": [
+      "Gianantonio Capizucchi",
+      "Bersvend Martinussen Røkkum"
+    ],
+    "gold_decomposition": [
+      [
+        "Gianantonio Capizucchi",
+        "date of birth",
+        "24 October 1515"
+      ],
+      [
+        "Bersvend Martinussen Røkkum",
+        "date of birth",
+        "2 February 1806"
+      ]
+    ]
+  },
+  {
+    "question_id": "2wiki_parallel_4f0d28fb088b11ebbd6fac1f6bf848b6",
+    "source": "2WikiMultiHopQA",
+    "topology_type": "parallel",
+    "sub_topology": "comparison",
+    "lang": "en",
+    "question": "Who lived longer, Louis-Armand-Constantin De Rohan or Adalberto Pereira Dos Santos?",
+    "gold_answer": "Adalberto Pereira Dos Santos",
+    "gold_answer_aliases": [
+      "Adalberto Pereira Dos Santos"
+    ],
+    "gold_doc_titles": [
+      "Adalberto Pereira dos Santos",
+      "Louis-Armand-Constantin de Rohan"
+    ],
+    "gold_decomposition": [
+      [
+        "Louis-Armand-Constantin de Rohan",
+        "date of birth",
+        "6 April 1732"
+      ],
+      [
+        "Louis-Armand-Constantin de Rohan",
+        "date of death",
+        "27 July 1794"
+      ],
+      [
+        "Adalberto Pereira dos Santos",
+        "date of birth",
+        "11 April 1905"
+      ],
+      [
+        "Adalberto Pereira dos Santos",
+        "date of death",
+        "2 April 1984"
+      ]
+    ]
+  },
+  {
+    "question_id": "2wiki_parallel_7fa3f5ae086d11ebbd62ac1f6bf848b6",
+    "source": "2WikiMultiHopQA",
+    "topology_type": "parallel",
+    "sub_topology": "comparison",
+    "lang": "en",
+    "question": "Which film came out first, Kumbasaram or Mystery Of The 13Th Guest?",
+    "gold_answer": "Mystery Of The 13Th Guest",
+    "gold_answer_aliases": [
+      "Mystery Of The 13Th Guest"
+    ],
+    "gold_doc_titles": [
+      "Mystery of the 13th Guest",
+      "Kumbasaram"
+    ],
+    "gold_decomposition": [
+      [
+        "Kumbasaram",
+        "publication date",
+        "2015"
+      ],
+      [
+        "Mystery of the 13th Guest",
+        "publication date",
+        "1943"
+      ]
+    ]
+  },
+  {
+    "question_id": "2wiki_parallel_7e2f71dd09c211ebbdb0ac1f6bf848b6",
+    "source": "2WikiMultiHopQA",
+    "topology_type": "parallel",
+    "sub_topology": "comparison",
+    "lang": "en",
+    "question": "Are both Oregon Coast Technology School and Pierre Elliott Trudeau High School located in the same country?",
+    "gold_answer": "no",
+    "gold_answer_aliases": [
+      "no"
+    ],
+    "gold_doc_titles": [
+      "Pierre Elliott Trudeau High School",
+      "Oregon Coast Technology School"
+    ],
+    "gold_decomposition": [
+      [
+        "Oregon Coast Technology School",
+        "country",
+        "United States"
+      ],
+      [
+        "Pierre Elliott Trudeau High School",
+        "country",
+        "Canada"
+      ]
+    ]
+  },
+  {
+    "question_id": "musique_serial_2hop__816977_6455",
+    "source": "MuSiQue",
+    "topology_type": "serial",
+    "sub_topology": "2hop",
+    "lang": "en",
+    "question": "The developer of Mozilla Sunbird created which browser?",
+    "gold_answer": "Firefox",
+    "gold_answer_aliases": [
+      "Firefox",
+      "Firefox web browser",
+      "Mozilla Firefox"
+    ],
+    "gold_doc_titles": [
+      "Web browser",
+      "Mozilla Sunbird"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 816977,
+        "question": "Mozilla Sunbird >> developer",
+        "answer": "Mozilla Foundation",
+        "paragraph_support_idx": 15
+      },
+      {
+        "id": 6455,
+        "question": "What was the resulting browser for #1 ?",
+        "answer": "Firefox",
+        "paragraph_support_idx": 13
+      }
+    ]
+  },
+  {
+    "question_id": "musique_serial_3hop1__465684_160545_34751",
+    "source": "MuSiQue",
+    "topology_type": "serial",
+    "sub_topology": "3hop1",
+    "lang": "en",
+    "question": "What year did the country that includes the birth city of Bodindecha form an alliance with Japan?",
+    "gold_answer": "1941",
+    "gold_answer_aliases": [
+      "1941"
+    ],
+    "gold_doc_titles": [
+      "Bodindecha",
+      "Bang Bon District",
+      "Pacific War"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 465684,
+        "question": "Bodindecha >> place of birth",
+        "answer": "Bangkok",
+        "paragraph_support_idx": 0
+      },
+      {
+        "id": 160545,
+        "question": "Where is #1 located?",
+        "answer": "Thailand",
+        "paragraph_support_idx": 18
+      },
+      {
+        "id": 34751,
+        "question": "What year did #2 form an alliance with Japan?",
+        "answer": "1941",
+        "paragraph_support_idx": 1
+      }
+    ]
+  },
+  {
+    "question_id": "musique_serial_4hop1__161765_53706_795904_580996",
+    "source": "MuSiQue",
+    "topology_type": "serial",
+    "sub_topology": "4hop1",
+    "lang": "en",
+    "question": "What city shares a border with the city where the person who went to the state where Englebart died during the gold rush works?",
+    "gold_answer": "Rio Linda",
+    "gold_answer_aliases": [
+      "Rio Linda"
+    ],
+    "gold_doc_titles": [
+      "California Gold Rush",
+      "Douglas Engelbart",
+      "History of Sacramento, California",
+      "Rio Linda High School"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 161765,
+        "question": "In what state did Engelbart die?",
+        "answer": "California",
+        "paragraph_support_idx": 14
+      },
+      {
+        "id": 53706,
+        "question": "someone who went to #1 during the gold rush",
+        "answer": "Samuel Brannan",
+        "paragraph_support_idx": 1
+      },
+      {
+        "id": 795904,
+        "question": "#2 >> work location",
+        "answer": "Sacramento",
+        "paragraph_support_idx": 3
+      },
+      {
+        "id": 580996,
+        "question": "#3 >> shares border with",
+        "answer": "Rio Linda",
+        "paragraph_support_idx": 12
+      }
+    ]
+  },
+  {
+    "question_id": "musique_serial_2hop__23459_35124",
+    "source": "MuSiQue",
+    "topology_type": "serial",
+    "sub_topology": "2hop",
+    "lang": "en",
+    "question": "How many books were said to be written by the most influential in Islamic philosophy?",
+    "gold_answer": "450",
+    "gold_answer_aliases": [
+      "450"
+    ],
+    "gold_doc_titles": [
+      "Muslim world",
+      "History of science"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 23459,
+        "question": "Who was most influential in Islamic philosophy?",
+        "answer": "Ibn Sina",
+        "paragraph_support_idx": 17
+      },
+      {
+        "id": 35124,
+        "question": "How many books were said to have been written by #1 ?",
+        "answer": "450",
+        "paragraph_support_idx": 8
+      }
+    ]
+  },
+  {
+    "question_id": "musique_serial_3hop1__756602_831637_91775",
+    "source": "MuSiQue",
+    "topology_type": "serial",
+    "sub_topology": "3hop1",
+    "lang": "en",
+    "question": "What does seal stand for in the U.S. military branch that operates a list of destroyer classes as well as the USS Jason?",
+    "gold_answer": "Sea, Air, and Land",
+    "gold_answer_aliases": [
+      "Sea, Air, and Land"
+    ],
+    "gold_doc_titles": [
+      "List of destroyer classes of the United States Navy",
+      "United States Navy SEALs",
+      "USS Jason (AR-8)"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 756602,
+        "question": "USS Jason >> operator",
+        "answer": "United States Navy",
+        "paragraph_support_idx": 9
+      },
+      {
+        "id": 831637,
+        "question": "list of destroyer classes of #1 >> operator",
+        "answer": "U.S. Navy",
+        "paragraph_support_idx": 13
+      },
+      {
+        "id": 91775,
+        "question": "what does seal stand for in #2 seals",
+        "answer": "Sea, Air, and Land",
+        "paragraph_support_idx": 16
+      }
+    ]
+  },
+  {
+    "question_id": "musique_hybrid_dag_3hop2__127483_156850_10557",
+    "source": "MuSiQue",
+    "topology_type": "hybrid_dag",
+    "sub_topology": "3hop2",
+    "lang": "en",
+    "question": "What was the language Auctor comes from during the era of Fastrada's spouse later known as?",
+    "gold_answer": "Medieval Latin",
+    "gold_answer_aliases": [
+      "Medieval Latin"
+    ],
+    "gold_doc_titles": [
+      "Auctor",
+      "Fastrada",
+      "Middle Ages"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 127483,
+        "question": "In what language is Auctor?",
+        "answer": "Latin",
+        "paragraph_support_idx": 13
+      },
+      {
+        "id": 156850,
+        "question": "What is Fastrada's spouse's name?",
+        "answer": "Charlemagne",
+        "paragraph_support_idx": 12
+      },
+      {
+        "id": 10557,
+        "question": "What was the #1 of #2 's era later known as?",
+        "answer": "Medieval Latin",
+        "paragraph_support_idx": 19
+      }
+    ]
+  },
+  {
+    "question_id": "musique_hybrid_dag_4hop2__9988_158985_70784_79935",
+    "source": "MuSiQue",
+    "topology_type": "hybrid_dag",
+    "sub_topology": "4hop2",
+    "lang": "en",
+    "question": "When was the kingdom lying immediately to the north of the region prevailing with \"Near East\" disgrace and the region having the most growth in desalination for agricultural use created?",
+    "gold_answer": "1930",
+    "gold_answer_aliases": [
+      "1930"
+    ],
+    "gold_doc_titles": [
+      "Near East",
+      "History of Saudi Arabia",
+      "Geography of Saudi Arabia",
+      "Water resources"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 9988,
+        "question": "What prevailed with the disgrace of \"Near East\"?",
+        "answer": "\"Middle East\"",
+        "paragraph_support_idx": 1
+      },
+      {
+        "id": 158985,
+        "question": "Where is the most growth taking place in desalination for agricultural use?",
+        "answer": "Persian Gulf",
+        "paragraph_support_idx": 3
+      },
+      {
+        "id": 70784,
+        "question": "what region lies immediately to the north of #1 and #2",
+        "answer": "Kingdom of Saudi Arabia",
+        "paragraph_support_idx": 18
+      },
+      {
+        "id": 79935,
+        "question": "when was #3 created",
+        "answer": "1930",
+        "paragraph_support_idx": 7
+      }
+    ]
+  },
+  {
+    "question_id": "musique_hybrid_dag_4hop3__373866_5189_38229_86687",
+    "source": "MuSiQue",
+    "topology_type": "hybrid_dag",
+    "sub_topology": "4hop3",
+    "lang": "en",
+    "question": "A group of nations of which the People's Socialist Republic of Albania was a member was controlled by one country. When did that country agree to a unified Germany inside of the organization Eisenhower would not discuss during the campaign?",
+    "gold_answer": "May 1990",
+    "gold_answer_aliases": [
+      "May 1990",
+      "1990"
+    ],
+    "gold_doc_titles": [
+      "Dwight D. Eisenhower",
+      "German reunification",
+      "Warsaw Pact",
+      "Hero of Socialist Labour (Albania)"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 373866,
+        "question": "People's Socialist Republic of Albania >> member of",
+        "answer": "Warsaw Pact",
+        "paragraph_support_idx": 5
+      },
+      {
+        "id": 5189,
+        "question": "Which nation was in effective control of both political and military functions of #1 ?",
+        "answer": "the USSR",
+        "paragraph_support_idx": 3
+      },
+      {
+        "id": 38229,
+        "question": "What topic did Eisenhower not discuss during the campaign?",
+        "answer": "NATO",
+        "paragraph_support_idx": 13
+      },
+      {
+        "id": 86687,
+        "question": "when did the #2 agree to a unified germany inside of #3",
+        "answer": "May 1990",
+        "paragraph_support_idx": 14
+      }
+    ]
+  },
+  {
+    "question_id": "musique_hybrid_dag_3hop2__92991_38326_76291",
+    "source": "MuSiQue",
+    "topology_type": "hybrid_dag",
+    "sub_topology": "3hop2",
+    "lang": "en",
+    "question": "When did the party Harlan and Stewart were affiliated with gain control of the body which determines rules of the US House and US Senate?",
+    "gold_answer": "January 2015",
+    "gold_answer_aliases": [
+      "January 2015"
+    ],
+    "gold_doc_titles": [
+      "2014 United States Senate elections",
+      "Dwight D. Eisenhower",
+      "Standing Rules of the United States Senate"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 92991,
+        "question": "who determines the rules of the us house and us senate",
+        "answer": "The Senate",
+        "paragraph_support_idx": 15
+      },
+      {
+        "id": 38326,
+        "question": "What were Harlan and Stewart's party affiliations?",
+        "answer": "Republicans",
+        "paragraph_support_idx": 4
+      },
+      {
+        "id": 76291,
+        "question": "when did #2 take control of the #1",
+        "answer": "January 2015",
+        "paragraph_support_idx": 10
+      }
+    ]
+  },
+  {
+    "question_id": "musique_hybrid_dag_4hop2__71753_261673_70784_79935",
+    "source": "MuSiQue",
+    "topology_type": "hybrid_dag",
+    "sub_topology": "4hop2",
+    "lang": "en",
+    "question": "When was the region that lies to the north of the where Israel is located and the location of Shamal created?",
+    "gold_answer": "1930",
+    "gold_answer_aliases": [
+      "1930"
+    ],
+    "gold_doc_titles": [
+      "Geography of Saudi Arabia",
+      "Israel",
+      "History of Saudi Arabia",
+      "Shamal (wind)"
+    ],
+    "gold_decomposition": [
+      {
+        "id": 71753,
+        "question": "what region of the world is israel located",
+        "answer": "Middle East,",
+        "paragraph_support_idx": 3
+      },
+      {
+        "id": 261673,
+        "question": "shamal >> located on terrain feature",
+        "answer": "Persian Gulf",
+        "paragraph_support_idx": 0
+      },
+      {
+        "id": 70784,
+        "question": "what region lies immediately to the north of #1 and #2",
+        "answer": "Kingdom of Saudi Arabia",
+        "paragraph_support_idx": 6
+      },
+      {
+        "id": 79935,
+        "question": "when was #3 created",
+        "answer": "1930",
+        "paragraph_support_idx": 17
+      }
+    ]
+  },
+  {
+    "question_id": "popqa_2927003",
+    "source": "PopQA",
+    "topology_type": "single_hop",
+    "sub_topology": "1hop",
+    "lang": "en",
+    "question": "What genre is Starship Troopers: Terran Ascendancy?",
+    "gold_answer": "real-time tactics",
+    "gold_answer_aliases": [
+      "real-time tactics",
+      "RTT",
+      "real time tactics"
+    ],
+    "gold_doc_titles": [
+      "Starship Troopers: Terran Ascendancy"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "popqa_6078954",
+    "source": "PopQA",
+    "topology_type": "single_hop",
+    "sub_topology": "1hop",
+    "lang": "en",
+    "question": "Who was the composer of Universe?",
+    "gold_answer": "Eldon Rathburn",
+    "gold_answer_aliases": [
+      "Eldon Rathburn",
+      "Eldon Davis Rathburn"
+    ],
+    "gold_doc_titles": [
+      "Universe (1960 film)"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "popqa_1686432",
+    "source": "PopQA",
+    "topology_type": "single_hop",
+    "sub_topology": "1hop",
+    "lang": "en",
+    "question": "Who was the screenwriter for Simon?",
+    "gold_answer": "Marshall Brickman",
+    "gold_answer_aliases": [
+      "Marshall Brickman"
+    ],
+    "gold_doc_titles": [
+      "Simon (1980 film)"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "popqa_182279",
+    "source": "PopQA",
+    "topology_type": "single_hop",
+    "sub_topology": "1hop",
+    "lang": "en",
+    "question": "Who is the author of Lost?",
+    "gold_answer": "Gregory Maguire",
+    "gold_answer_aliases": [
+      "Gregory Maguire"
+    ],
+    "gold_doc_titles": [
+      "Lost (Maguire novel)"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "popqa_5082977",
+    "source": "PopQA",
+    "topology_type": "single_hop",
+    "sub_topology": "1hop",
+    "lang": "en",
+    "question": "What is the religion of Marian University?",
+    "gold_answer": "Catholic Church",
+    "gold_answer_aliases": [
+      "Catholic Church",
+      "Roman Catholic Church",
+      "Church",
+      "Roman Apostolic Catholic Church"
+    ],
+    "gold_doc_titles": [
+      "Marian University (Indiana)"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "frames_7",
+    "source": "FRAMES",
+    "topology_type": "frames_hard",
+    "sub_topology": "Multiple constraints | Temporal reasoning",
+    "lang": "en",
+    "question": "As of Aug 3, 2024, the artist who released the album \"Father of Asahd\" went to the same high school as an Olympic diver. How many Olympic teams did this diver participate on?",
+    "gold_answer": "2",
+    "gold_answer_aliases": [
+      "2"
+    ],
+    "reasoning_types": "Multiple constraints | Temporal reasoning",
+    "gold_doc_titles": [
+      "Father of Asahd",
+      "DJ Khaled",
+      "Dr. Phillips High School",
+      "Mark Ruiz"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "frames_447",
+    "source": "FRAMES",
+    "topology_type": "frames_hard",
+    "sub_topology": "Numerical reasoning | Tabular reasoning | Multiple constraints",
+    "lang": "en",
+    "question": "The star of the TV show \"The Bear\" had his breakout role on a Showtime show. The actress who played his older sister on that Showtime show released an album in 2007. The label who released her album released their first album 27 years previous. From their first album, what number did the title track reach on the Billboard Hot 100?",
+    "gold_answer": "Number 3",
+    "gold_answer_aliases": [
+      "Number 3"
+    ],
+    "reasoning_types": "Numerical reasoning | Tabular reasoning | Multiple constraints",
+    "gold_doc_titles": [
+      "The Bear (TV series)",
+      "Jeremy Allen White",
+      "Shameless (American TV series)",
+      "Emmy Rossum",
+      "Geffen Records",
+      "The Wanderer (Donna Summer album)"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "frames_511",
+    "source": "FRAMES",
+    "topology_type": "frames_hard",
+    "sub_topology": "Numerical reasoning | Multiple constraints",
+    "lang": "en",
+    "question": "How many more solo studio albums did Taylor Swift release than Beyonce between the years 2003-2023 (not including re-recorded albums)?",
+    "gold_answer": "3",
+    "gold_answer_aliases": [
+      "3"
+    ],
+    "reasoning_types": "Numerical reasoning | Multiple constraints",
+    "gold_doc_titles": [
+      "Beyoncé",
+      "Taylor Swift"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "frames_311",
+    "source": "FRAMES",
+    "topology_type": "frames_hard",
+    "sub_topology": "Multiple constraints | Temporal reasoning",
+    "lang": "en",
+    "question": "Who was elected the United States President in the same year that a ship, which was named after the snake that some argue killed Cleopatra, wrecked after the United Kingdom captured it from France?",
+    "gold_answer": "Andrew Jackson",
+    "gold_answer_aliases": [
+      "Andrew Jackson"
+    ],
+    "reasoning_types": "Multiple constraints | Temporal reasoning",
+    "gold_doc_titles": [
+      "Cleopatra",
+      "HMS Asp",
+      "French brig Serpent (1807)",
+      "1828 United States presidential election"
+    ],
+    "gold_decomposition": []
+  },
+  {
+    "question_id": "frames_663",
+    "source": "FRAMES",
+    "topology_type": "frames_hard",
+    "sub_topology": "Multiple constraints",
+    "lang": "en",
+    "question": "What was the daily average passenger count in 2011 of the first station on the train line that serves Hiraka Train Station in Japan?",
+    "gold_answer": "2,851 Passengers",
+    "gold_answer_aliases": [
+      "2,851 Passengers"
+    ],
+    "reasoning_types": "Multiple constraints",
+    "gold_doc_titles": [
+      "Hiraka Station",
+      "Kōnan Railway Kōnan Line",
+      "Hirosaki Station"
+    ],
+    "gold_decomposition": []
+  }
+]

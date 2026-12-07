@@ -1,0 +1,57 @@
+# ==========================================
+# 1. 機密情報・APIキー（最優先で除外）
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# 2. データセット・キャッシュ・埋め込み行列（大容量ファイル）
+# ==========================================
+data/wiki_cache.json
+data/index_cache/
+data/*_corpus.json
+*.npy
+*.npz
+*.parquet
+*.db
+*.sqlite3
+
+# ※質問JSON (en_benchmark_1000.json 等) もサイズが大きい場合は以下を有効化
+# data/
+
+# ==========================================
+# 3. 実験の生ログ（大量のJSONL）
+# ==========================================
+results/*.jsonl
+results/*_errors.jsonl
+# ※集計CSV (summary_*.csv) もGit管理しない場合は以下を有効化
+# results/
+
+# ==========================================
+# 4. Python 仮想環境・バイトコード・キャッシュ
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# ==========================================
+# 5. OS・エディタ生成ファイル（Windows / WSL / VS Code）
+# ==========================================
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
+*.log
+*.tmp
