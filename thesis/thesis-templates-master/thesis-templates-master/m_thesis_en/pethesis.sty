@@ -1,0 +1,161 @@
+% Based on pethesis.sty v1.3.1 (2013), Takashi Michikawa,
+% with the original Waseda laboratory adaptations.
+\NeedsTeXFormat{LaTeX2e}[2021-06-01]
+\ProvidesPackage{pethesis}[2026/09/08 v2.1 English master's thesis]
+\@ifclassloaded{jsbook}{}{\PackageError{pethesis}{Use the jsbook class}{This style requires pLaTeX and jsbook.}}
+\RequirePackage{fancyhdr}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[scaled=.90]{helvet}
+\RequirePackage{graphicx}
+\RequirePackage{etoolbox}
+\renewcommand{\headfont}{\normalfont\rmfamily\bfseries}
+\renewcommand{\contentsname}{Contents}
+\renewcommand{\listfigurename}{List of Figures}
+\renewcommand{\listtablename}{List of Tables}
+\renewcommand{\figurename}{Fig.\space}
+\renewcommand{\tablename}{Table\space}
+\renewcommand{\bibname}{References}
+\renewcommand{\appendixname}{Appendix\space}
+\renewcommand{\prechaptername}{Chapter\space}
+\renewcommand{\postchaptername}{}
+
+% Preserve the physical text area and offsets of the original template.
+% jsbook's 12pt option uses magnification: retain true units here.
+\setlength{\hoffset}{0truemm}
+\setlength{\voffset}{0truemm}
+\setlength{\textwidth}{166truemm}
+\setlength{\textheight}{244truemm}
+\setlength{\oddsidemargin}{-3.4truemm}
+\setlength{\evensidemargin}{-3.4truemm}
+\setlength{\topmargin}{-16.4truemm}
+% jsbook normally places page numbers in the header, leaving footskip zero.
+% This template uses a footer: reserve a physical gap below the text area.
+\setlength{\footskip}{10truemm}
+
+% All cover values are supplied by the author in mthesis.tex.
+\newcommand{\pethesis@field}[1]{%
+  \expandafter\gdef\csname @#1\endcsname{}%
+  \expandafter\newcommand\csname #1\endcsname[1]{%
+    \expandafter\gdef\csname @#1\endcsname{##1}}}
+\forcsvlist{\pethesis@field}{studentid,supervisor,department,graduateschool,university,degree,submissiondate,researchguidance,thesistype,copyrightyear}
+\newcommand{\pethesis@required}[1]{%
+  \expandafter\ifx\csname @#1\endcsname\@empty
+    \PackageError{pethesis}{Missing required field: #1}{Set the #1 command in mthesis.tex before maketitle.}%
+  \fi}
+\renewcommand{\maketitle}{%
+  \forcsvlist{\pethesis@required}{title,author,studentid,supervisor,department,graduateschool,university,degree,submissiondate,researchguidance,thesistype}%
+  \clearpage
+  \thispagestyle{empty}%
+  \begingroup
+  \normalfont\rmfamily
+  \null\vskip0.7in
+  \begin{center}\large\@title\par\end{center}
+  \vspace{1.5in}
+  \begin{center}\large
+    \MakeUppercase{\@thesistype}\\
+    \MakeUppercase{Submitted to the \@department},\\
+    \MakeUppercase{the \@graduateschool}\\
+    \MakeUppercase{of \@university}\\
+    IN PARTIAL FULFILLMENT OF THE REQUIREMENTS\\
+    FOR THE DEGREE OF\\
+    \MakeUppercase{\@degree}\par
+    \vspace{20pt}
+    \@submissiondate\par
+  \end{center}
+  \vfill
+  \begin{center}\vspace{50pt}
+    \@author\\\@studentid\\[30pt]
+    Advisor: \@supervisor\\
+    Research guidance: \@researchguidance
+  \end{center}
+  \vskip.1in\par
+  \endgroup
+  \clearpage}
+
+\newcommand{\copyrightpage}{%
+  \pethesis@required{copyrightyear}%
+  \clearpage\thispagestyle{empty}
+  \null\vfill
+  \begin{center}\large
+    Copyright \copyright\ \@copyrightyear\ by \@author\\
+    ALL RIGHTS RESERVED
+  \end{center}
+  \vfill\clearpage}
+
+% Normal paragraph flow allows abstracts longer than one page.
+\newenvironment{coverabstract}{%
+  \clearpage\pagestyle{empty}\thispagestyle{empty}%
+  \vspace*{40truemm}
+  \begin{center}\bfseries\large Abstract\end{center}
+  \noindent\ignorespaces
+}{\par\clearpage}
+
+% Ordinary pages retain alternating headers; opening pages show only a footer.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\nouppercase{\leftmark}}
+\fancyhead[RO]{\small\nouppercase{\rightmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\chaptermark}[1]{%
+  \markboth{\ifnum\c@secnumdepth>\m@ne\if@mainmatter
+    \@chapapp\space\thechapter\quad\fi\fi #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+% A dedicated opening-page style applies to numbered and unnumbered chapters.
+\fancypagestyle{thesischapter}{%
+  \fancyhf{}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}}
+% Patch only the page style; keep the current jsbook chapter implementation.
+\patchcmd{\chapter}{\plainifnotempty}{\thispagestyle{thesischapter}}{}{%
+  \PackageError{pethesis}{Cannot set chapter-opening page style}{The jsbook chapter implementation has changed.}}
+
+% jsbook already adds References to the TOC; use its bibliography unchanged.
+\newenvironment{acknowledgement}{%
+  \chapter*{Acknowledgements}
+  \markboth{Acknowledgements}{Acknowledgements}
+  \addcontentsline{toc}{chapter}{Acknowledgements}
+}{\par}
+
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+   {.6\Cvs \@plus.2\Cdp \@minus.2\Cdp}%
+   {.1\Cvs \@plus.1\Cdp}%
+   {\reset@font\large\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+   {0.2\Cvs \@plus.05\Cdp \@minus.1\Cdp}%
+   {0.01\Cvs \@plus.01\Cdp}%
+   {\reset@font\normalsize\bfseries}}
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{\z@}%
+   {0.15\Cvs \@plus.1\Cdp \@minus.1\Cdp}%
+   {0.01\Cvs \@plus.01\Cdp}%
+   {\reset@font\normalsize\bfseries}}
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}{\z@}%
+   {1.5ex \@plus .2ex \@minus .2ex}%
+   {-1em}%
+   {\reset@font\normalsize\bfseries}}
+\renewcommand{\subparagraph}{\@startsection{subparagraph}{5}{\z@}%
+   {1.5ex \@plus .2ex \@minus .2ex}%
+   {-1em}%
+   {\reset@font\normalsize\bfseries}}
+
+
+
+\def\@makechapterhead#1{
+\vspace*{2\Cvs}
+{\parindent \z@ \raggedright \normalfont
+\huge \bfseries \headfont
+\ifnum \c@secnumdepth >\m@ne
+\if@mainmatter
+\@chapapp\thechapter\@chappos
+\quad
+\fi
+\fi
+\bigbreak
+#1\par\nobreak
+\vskip 2\Cvs}}
+
+% Use the maintained class's TOC implementation (no tocstyle dependency).
+\setcounter{tocdepth}{2}
+\renewcommand{\@dotsep}{1}

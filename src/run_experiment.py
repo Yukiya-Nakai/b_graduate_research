@@ -25,13 +25,15 @@ CORE_PRESETS: Dict[str, Dict[str, Any]] = {
         "model_name": "google/gemma-4-26b-a4b-it",
         "api_key_env": "OPENROUTER_API_KEY",
         "base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.0,
         "seed": 42,
         "extra_body": {
+            "reasoning": {"enabled": False},
             "provider": {
-                "order": ["DeepInfra"],
+                "order": ["deepinfra"],
                 "allow_fallbacks": False,
                 "require_parameters": True,
-            }
+            },
         },
     },
     "qwen38_27b": {
@@ -39,22 +41,24 @@ CORE_PRESETS: Dict[str, Dict[str, Any]] = {
         "model_name": "qwen/qwen3.8-27b",
         "api_key_env": "OPENROUTER_API_KEY",
         "base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.0,
         "seed": 42,
         "extra_body": {
+            "reasoning": {"enabled": False},
             "provider": {
-                "order": ["DeepInfra"],
+                "order": ["deepinfra"],
                 "allow_fallbacks": False,
                 "require_parameters": True,
-            }
+            },
         },
     },
     "gpt61_terra": {
         "backend": "openai",
         "model_name": "gpt-6.1-terra",
         "api_key_env": "OPENAI_API_KEY",
-        "temperature": None,
-        "reasoning_effort": "low",
-        "service_tier": "flex",  # 半額ティア（急ぐ場合は "default" へ変更）
+        "temperature": 0.0,
+        "reasoning_effort": "none",  # ★ "low" -> "none" で思考OFFに統一
+        "service_tier": "flex",
         "seed": 42,
         "timeout": 180.0,
     },
@@ -63,13 +67,15 @@ CORE_PRESETS: Dict[str, Dict[str, Any]] = {
 # 固定検索エージェント（Gemma 4 E4B API）
 WORKER_CONFIG: Dict[str, Any] = {
     "backend": "openai",
-    "model_name": "google/gemma-4-e4b-it",
+    "model_name": "google/gemma-3-4b-it",
     "api_key_env": "OPENROUTER_API_KEY",
     "base_url": "https://openrouter.ai/api/v1",
+    "structured_mode": "json_object",  # ★全試行を JSON Mode で統一
+    "max_tokens": 768,
     "seed": 42,
     "extra_body": {
         "provider": {
-            "order": ["DeepInfra"],
+            "order": ["deepinfra"],
             "allow_fallbacks": False,
             "require_parameters": True,
         }
@@ -82,7 +88,7 @@ TARGET_CORES = ["gemma4_26b", "qwen38_27b", "gpt61_terra"]
 NUM_SEARCH_AGENTS = 5
 MAX_CONCURRENT_RUNS = 10  # レート制限429が出る場合は 5~8 に下げる
 RETRIEVER_TOP_K = 3
-RETRIEVER_DEVICE = "cuda"  # 完全API運用でGPUが空くためCUDAで高速検索
+RETRIEVER_DEVICE = "cpu"  # 完全API運用でGPUが空くためCUDAで高速検索
 OUTPUT_DIR = Path("results")
 
 
@@ -115,7 +121,7 @@ async def run_for_core_model(
     synthesizer = SynthesizerAgent(llm_client=core_llm)
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    run_tag = f"{BENCHMARK_PATH.stem}__{core_key}__gemma4_e4b"
+    run_tag = f"{BENCHMARK_PATH.stem}__{core_key}__gemma3_4b"
     out_jsonl = OUTPUT_DIR / f"{run_tag}.jsonl"
     err_jsonl = OUTPUT_DIR / f"{run_tag}_errors.jsonl"
     completed_keys = load_completed_keys(out_jsonl)
@@ -221,6 +227,7 @@ async def main() -> None:
     corpus = load_frozen_corpus(CORPUS_PATH)
     retriever = HybridRRFRetriever(
         documents=corpus,
+        embedding_model_name="BAAI/bge-small-en-v1.5",
         index_name=INDEX_NAME,
         batch_size=32,
         device=RETRIEVER_DEVICE,

@@ -1,5 +1,7 @@
 from typing import Dict, List, Literal
 from pydantic import BaseModel, Field
+from typing import Any
+from pydantic import BaseModel, model_validator
 
 
 class Document(BaseModel):
@@ -31,6 +33,15 @@ class RewrittenQueryOutput(BaseModel):
     resolved_query: str = Field(
         description="前段タスクの結果を反映して未知の変数を具体化した検索・実行クエリ（入力クエリと同じ言語）"
     )
+    
+    @model_validator(mode="before")
+    @classmethod
+    def _normalize_key_typos(cls, data: Any) -> Any:
+        if isinstance(data, dict) and "needs_retrieval" not in data and "needs_retrival" in data:
+            data = dict(data)
+            data["needs_retrieval"] = data.pop("needs_retrival")
+        return data
+    
 
 
 class WorkerExtractionOutput(BaseModel):
@@ -48,6 +59,31 @@ class WorkerExtractionOutput(BaseModel):
         default="",
         description="INSUFFICIENT_INFOの場合、何が不足していたかの簡潔な理由",
     )
+    
+    @model_validator(mode="before")
+    @classmethod
+    def _normalize_worker_output(cls, data: Any) -> Any:
+        if not isinstance(data, dict):
+            return data
+        cleaned = {}
+        for k, v in data.items():
+            # ':status' のようなキー先頭/末尾の余計な記号を除去
+            nk = k.strip().lstrip(":") if isinstance(k, str) else k
+            cleaned[nk] = v
+
+        # status='NOT_FOUND' 等を 'INSUFFICIENT_INFO' へ正規化
+        st = cleaned.get("status")
+        if isinstance(st, str) and st.strip().upper() in ("NOT_FOUND", "INSUFFICIENT", "FAILED"):
+            cleaned["status"] = "INSUFFICIENT_INFO"
+
+        # used_doc_ids 内の int 等を文字列へ変換
+        uds = cleaned.get("used_doc_ids")
+        if isinstance(uds, list):
+            cleaned["used_doc_ids"] = [str(x) for x in uds if x is not None]
+        elif uds is not None and not isinstance(uds, list):
+            cleaned["used_doc_ids"] = [str(uds)]
+
+        return cleaned
 
 
 class TaskExecutionResult(BaseModel):

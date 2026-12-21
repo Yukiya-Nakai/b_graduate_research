@@ -1,0 +1,241 @@
+scope,model,topology,condition,em,full_gold,f1,ret_rec
+gemma4_26b,Gemma 4 26B,single_hop,SA(k=3),51.0,94.5,62.93,94.5
+gemma4_26b,Gemma 4 26B,parallel,SA(k=3),86.5,89.5,86.5,94.75
+gemma4_26b,Gemma 4 26B,serial,SA(k=3),9.5,9.0,10.33,40.08
+gemma4_26b,Gemma 4 26B,hybrid_dag,SA(k=3),1.0,1.0,3.0,27.04
+gemma4_26b,Gemma 4 26B,frames_hard,SA(k=3),9.5,18.0,12.84,55.29
+gemma4_26b,Gemma 4 26B,OVERALL,SA(k=3),31.5,42.4,35.12,62.33
+gemma4_26b,Gemma 4 26B,single_hop,SA(k=6),53.5,97.0,64.58,97.0
+gemma4_26b,Gemma 4 26B,parallel,SA(k=6),91.5,96.0,91.5,98.0
+gemma4_26b,Gemma 4 26B,serial,SA(k=6),11.0,12.5,12.18,44.21
+gemma4_26b,Gemma 4 26B,hybrid_dag,SA(k=6),0.0,2.0,1.7,32.79
+gemma4_26b,Gemma 4 26B,frames_hard,SA(k=6),14.5,41.5,18.67,71.35
+gemma4_26b,Gemma 4 26B,OVERALL,SA(k=6),34.1,49.8,37.73,68.67
+gemma4_26b,Gemma 4 26B,single_hop,4B:mp,51.0,94.0,59.6,94.0
+gemma4_26b,Gemma 4 26B,parallel,4B:mp,79.0,97.5,79.09,98.75
+gemma4_26b,Gemma 4 26B,serial,4B:mp,5.5,13.5,7.5,52.38
+gemma4_26b,Gemma 4 26B,hybrid_dag,4B:mp,0.5,8.0,5.24,48.46
+gemma4_26b,Gemma 4 26B,frames_hard,4B:mp,9.5,43.0,13.75,74.13
+gemma4_26b,Gemma 4 26B,OVERALL,4B:mp,29.1,51.2,33.04,73.54
+gemma4_26b,Gemma 4 26B,single_hop,4B:ms,53.0,92.0,59.1,92.0
+gemma4_26b,Gemma 4 26B,parallel,4B:ms,62.0,74.0,63.27,87.0
+gemma4_26b,Gemma 4 26B,serial,4B:ms,19.5,28.0,23.8,58.63
+gemma4_26b,Gemma 4 26B,hybrid_dag,4B:ms,3.0,12.0,6.75,44.71
+gemma4_26b,Gemma 4 26B,frames_hard,4B:ms,9.0,37.0,13.46,68.06
+gemma4_26b,Gemma 4 26B,OVERALL,4B:ms,29.3,48.6,33.28,70.08
+gemma4_26b,Gemma 4 26B,single_hop,4B:gp,45.5,92.0,53.53,92.0
+gemma4_26b,Gemma 4 26B,parallel,4B:gp,76.0,96.0,76.0,98.0
+gemma4_26b,Gemma 4 26B,serial,4B:gp,6.5,17.5,10.62,53.67
+gemma4_26b,Gemma 4 26B,hybrid_dag,4B:gp,1.0,10.5,4.52,52.79
+gemma4_26b,Gemma 4 26B,frames_hard,4B:gp,9.5,48.5,14.14,76.4
+gemma4_26b,Gemma 4 26B,OVERALL,4B:gp,27.7,52.9,31.76,74.57
+gemma4_26b,Gemma 4 26B,single_hop,4B:gs,44.5,88.5,51.97,88.5
+gemma4_26b,Gemma 4 26B,parallel,4B:gs,80.0,97.5,80.0,98.75
+gemma4_26b,Gemma 4 26B,serial,4B:gs,16.0,25.0,18.47,54.83
+gemma4_26b,Gemma 4 26B,hybrid_dag,4B:gs,2.5,15.0,4.26,50.17
+gemma4_26b,Gemma 4 26B,frames_hard,4B:gs,14.0,46.5,17.58,74.84
+gemma4_26b,Gemma 4 26B,OVERALL,4B:gs,31.4,54.5,34.45,73.42
+gemma4_26b,Gemma 4 26B,single_hop,12B:mp,52.0,94.0,60.21,94.0
+gemma4_26b,Gemma 4 26B,parallel,12B:mp,84.0,97.5,84.0,98.75
+gemma4_26b,Gemma 4 26B,serial,12B:mp,8.5,13.5,11.44,52.38
+gemma4_26b,Gemma 4 26B,hybrid_dag,12B:mp,1.0,8.0,3.51,48.46
+gemma4_26b,Gemma 4 26B,frames_hard,12B:mp,10.0,43.0,14.91,74.13
+gemma4_26b,Gemma 4 26B,OVERALL,12B:mp,31.1,51.2,34.81,73.54
+gemma4_26b,Gemma 4 26B,single_hop,12B:ms,51.5,91.5,58.71,91.5
+gemma4_26b,Gemma 4 26B,parallel,12B:ms,82.0,90.5,83.71,95.25
+gemma4_26b,Gemma 4 26B,serial,12B:ms,25.0,32.0,28.27,61.54
+gemma4_26b,Gemma 4 26B,hybrid_dag,12B:ms,3.5,13.5,6.64,41.75
+gemma4_26b,Gemma 4 26B,frames_hard,12B:ms,16.0,44.0,20.67,71.35
+gemma4_26b,Gemma 4 26B,OVERALL,12B:ms,35.6,54.3,39.6,72.28
+gemma4_26b,Gemma 4 26B,single_hop,12B:gp,46.5,92.0,55.62,92.0
+gemma4_26b,Gemma 4 26B,parallel,12B:gp,86.5,96.0,86.5,98.0
+gemma4_26b,Gemma 4 26B,serial,12B:gp,7.0,17.5,7.66,53.67
+gemma4_26b,Gemma 4 26B,hybrid_dag,12B:gp,1.5,10.5,5.04,52.79
+gemma4_26b,Gemma 4 26B,frames_hard,12B:gp,10.5,48.5,15.73,76.4
+gemma4_26b,Gemma 4 26B,OVERALL,12B:gp,30.4,52.9,34.11,74.57
+gemma4_26b,Gemma 4 26B,single_hop,12B:gs,42.0,85.0,48.85,85.0
+gemma4_26b,Gemma 4 26B,parallel,12B:gs,84.5,97.0,84.5,98.5
+gemma4_26b,Gemma 4 26B,serial,12B:gs,21.0,32.5,25.79,60.54
+gemma4_26b,Gemma 4 26B,hybrid_dag,12B:gs,4.0,20.0,7.53,51.0
+gemma4_26b,Gemma 4 26B,frames_hard,12B:gs,16.0,48.0,19.83,74.71
+gemma4_26b,Gemma 4 26B,OVERALL,12B:gs,33.5,56.5,37.3,73.95
+gpt61_terra,GPT-6.1 Terra,single_hop,SA(k=3),55.5,94.5,63.47,94.5
+gpt61_terra,GPT-6.1 Terra,parallel,SA(k=3),84.0,89.5,84.0,94.75
+gpt61_terra,GPT-6.1 Terra,serial,SA(k=3),7.5,9.0,8.2,40.08
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,SA(k=3),0.0,1.0,0.75,27.04
+gpt61_terra,GPT-6.1 Terra,frames_hard,SA(k=3),7.5,18.0,10.93,55.29
+gpt61_terra,GPT-6.1 Terra,OVERALL,SA(k=3),30.9,42.4,33.47,62.33
+gpt61_terra,GPT-6.1 Terra,single_hop,SA(k=6),56.5,97.0,64.21,97.0
+gpt61_terra,GPT-6.1 Terra,parallel,SA(k=6),88.5,96.0,88.5,98.0
+gpt61_terra,GPT-6.1 Terra,serial,SA(k=6),8.5,12.5,9.74,44.21
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,SA(k=6),0.5,2.0,1.1,32.79
+gpt61_terra,GPT-6.1 Terra,frames_hard,SA(k=6),12.5,41.5,17.14,71.35
+gpt61_terra,GPT-6.1 Terra,OVERALL,SA(k=6),33.3,49.8,36.14,68.67
+gpt61_terra,GPT-6.1 Terra,single_hop,4B:mp,49.5,94.5,55.41,94.5
+gpt61_terra,GPT-6.1 Terra,parallel,4B:mp,68.5,99.0,68.5,99.5
+gpt61_terra,GPT-6.1 Terra,serial,4B:mp,8.0,9.5,12.46,44.46
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,4B:mp,0.0,5.0,1.51,44.92
+gpt61_terra,GPT-6.1 Terra,frames_hard,4B:mp,16.0,35.5,21.44,67.11
+gpt61_terra,GPT-6.1 Terra,OVERALL,4B:mp,28.4,48.7,31.86,70.1
+gpt61_terra,GPT-6.1 Terra,single_hop,4B:ms,51.0,91.0,57.05,91.0
+gpt61_terra,GPT-6.1 Terra,parallel,4B:ms,58.0,73.5,58.0,86.5
+gpt61_terra,GPT-6.1 Terra,serial,4B:ms,13.0,19.5,15.76,44.88
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,4B:ms,7.0,12.5,8.72,42.88
+gpt61_terra,GPT-6.1 Terra,frames_hard,4B:ms,9.0,38.0,12.93,65.36
+gpt61_terra,GPT-6.1 Terra,OVERALL,4B:ms,27.6,46.9,30.49,66.12
+gpt61_terra,GPT-6.1 Terra,single_hop,4B:gp,46.0,91.0,52.82,91.0
+gpt61_terra,GPT-6.1 Terra,parallel,4B:gp,78.0,97.0,78.0,98.5
+gpt61_terra,GPT-6.1 Terra,serial,4B:gp,11.0,22.0,13.38,57.67
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,4B:gp,1.5,13.0,3.39,52.5
+gpt61_terra,GPT-6.1 Terra,frames_hard,4B:gp,14.5,53.5,21.47,79.2
+gpt61_terra,GPT-6.1 Terra,OVERALL,4B:gp,30.2,55.3,33.81,75.77
+gpt61_terra,GPT-6.1 Terra,single_hop,4B:gs,46.0,81.0,52.57,81.0
+gpt61_terra,GPT-6.1 Terra,parallel,4B:gs,74.0,95.5,74.0,97.5
+gpt61_terra,GPT-6.1 Terra,serial,4B:gs,18.0,24.0,20.02,52.33
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,4B:gs,6.5,12.5,7.66,49.21
+gpt61_terra,GPT-6.1 Terra,frames_hard,4B:gs,15.0,47.5,20.42,73.97
+gpt61_terra,GPT-6.1 Terra,OVERALL,4B:gs,31.9,52.1,34.93,70.8
+gpt61_terra,GPT-6.1 Terra,single_hop,12B:mp,52.0,94.5,61.41,94.5
+gpt61_terra,GPT-6.1 Terra,parallel,12B:mp,89.5,99.0,89.5,99.5
+gpt61_terra,GPT-6.1 Terra,serial,12B:mp,8.0,9.5,10.83,44.46
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,12B:mp,1.0,5.0,2.71,44.92
+gpt61_terra,GPT-6.1 Terra,frames_hard,12B:mp,16.0,35.5,20.49,67.11
+gpt61_terra,GPT-6.1 Terra,OVERALL,12B:mp,33.3,48.7,36.99,70.1
+gpt61_terra,GPT-6.1 Terra,single_hop,12B:ms,55.0,90.5,61.88,90.5
+gpt61_terra,GPT-6.1 Terra,parallel,12B:ms,87.0,92.5,87.0,96.0
+gpt61_terra,GPT-6.1 Terra,serial,12B:ms,14.5,20.5,16.45,43.5
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,12B:ms,6.5,12.5,7.04,37.42
+gpt61_terra,GPT-6.1 Terra,frames_hard,12B:ms,11.5,36.0,15.61,63.11
+gpt61_terra,GPT-6.1 Terra,OVERALL,12B:ms,34.9,50.4,37.6,66.1
+gpt61_terra,GPT-6.1 Terra,single_hop,12B:gp,50.0,91.0,59.16,91.0
+gpt61_terra,GPT-6.1 Terra,parallel,12B:gp,88.0,97.0,88.0,98.5
+gpt61_terra,GPT-6.1 Terra,serial,12B:gp,12.0,22.0,14.99,57.67
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,12B:gp,2.5,13.0,3.58,52.5
+gpt61_terra,GPT-6.1 Terra,frames_hard,12B:gp,14.0,53.5,20.19,79.2
+gpt61_terra,GPT-6.1 Terra,OVERALL,12B:gp,33.3,55.3,37.18,75.77
+gpt61_terra,GPT-6.1 Terra,single_hop,12B:gs,46.5,80.5,54.32,80.5
+gpt61_terra,GPT-6.1 Terra,parallel,12B:gs,87.5,95.5,87.5,97.5
+gpt61_terra,GPT-6.1 Terra,serial,12B:gs,17.0,26.5,20.77,55.88
+gpt61_terra,GPT-6.1 Terra,hybrid_dag,12B:gs,7.0,12.5,9.22,47.88
+gpt61_terra,GPT-6.1 Terra,frames_hard,12B:gs,19.0,44.0,25.25,73.03
+gpt61_terra,GPT-6.1 Terra,OVERALL,12B:gs,35.4,51.8,39.41,70.96
+qwen38_27b,Qwen 3.8 27B,single_hop,SA(k=3),53.5,94.5,61.6,94.5
+qwen38_27b,Qwen 3.8 27B,parallel,SA(k=3),86.0,89.5,86.0,94.75
+qwen38_27b,Qwen 3.8 27B,serial,SA(k=3),6.5,9.0,7.53,40.08
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,SA(k=3),0.5,1.0,1.5,27.04
+qwen38_27b,Qwen 3.8 27B,frames_hard,SA(k=3),8.0,18.0,10.71,55.29
+qwen38_27b,Qwen 3.8 27B,OVERALL,SA(k=3),30.9,42.4,33.47,62.33
+qwen38_27b,Qwen 3.8 27B,single_hop,SA(k=6),55.5,97.0,63.18,97.0
+qwen38_27b,Qwen 3.8 27B,parallel,SA(k=6),92.5,96.0,92.5,98.0
+qwen38_27b,Qwen 3.8 27B,serial,SA(k=6),8.0,12.5,9.08,44.21
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,SA(k=6),0.0,2.0,0.89,32.79
+qwen38_27b,Qwen 3.8 27B,frames_hard,SA(k=6),12.5,41.5,16.73,71.35
+qwen38_27b,Qwen 3.8 27B,OVERALL,SA(k=6),33.7,49.8,36.48,68.67
+qwen38_27b,Qwen 3.8 27B,single_hop,4B:mp,50.0,94.5,57.58,94.5
+qwen38_27b,Qwen 3.8 27B,parallel,4B:mp,75.0,98.0,75.0,99.0
+qwen38_27b,Qwen 3.8 27B,serial,4B:mp,8.5,14.0,11.55,51.62
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,4B:mp,1.5,6.5,6.23,48.54
+qwen38_27b,Qwen 3.8 27B,frames_hard,4B:mp,12.5,35.5,16.81,68.55
+qwen38_27b,Qwen 3.8 27B,OVERALL,4B:mp,29.5,49.7,33.43,72.44
+qwen38_27b,Qwen 3.8 27B,single_hop,4B:ms,40.0,89.5,46.71,89.5
+qwen38_27b,Qwen 3.8 27B,parallel,4B:ms,70.0,78.0,70.0,89.0
+qwen38_27b,Qwen 3.8 27B,serial,4B:ms,21.5,33.0,24.18,60.92
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,4B:ms,4.5,10.0,7.73,44.5
+qwen38_27b,Qwen 3.8 27B,frames_hard,4B:ms,12.5,38.0,17.53,68.9
+qwen38_27b,Qwen 3.8 27B,OVERALL,4B:ms,29.7,49.7,33.23,70.56
+qwen38_27b,Qwen 3.8 27B,single_hop,4B:gp,51.0,92.5,58.63,92.5
+qwen38_27b,Qwen 3.8 27B,parallel,4B:gp,83.5,97.5,83.5,98.75
+qwen38_27b,Qwen 3.8 27B,serial,4B:gp,15.5,22.5,18.3,57.08
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,4B:gp,2.5,10.0,6.58,51.33
+qwen38_27b,Qwen 3.8 27B,frames_hard,4B:gp,14.0,50.5,19.63,76.14
+qwen38_27b,Qwen 3.8 27B,OVERALL,4B:gp,33.3,54.6,37.33,75.16
+qwen38_27b,Qwen 3.8 27B,single_hop,4B:gs,48.0,86.5,54.9,86.5
+qwen38_27b,Qwen 3.8 27B,parallel,4B:gs,83.0,97.5,83.0,98.75
+qwen38_27b,Qwen 3.8 27B,serial,4B:gs,17.0,26.5,19.23,55.83
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,4B:gs,2.5,14.0,6.45,50.42
+qwen38_27b,Qwen 3.8 27B,frames_hard,4B:gs,16.0,44.0,20.66,73.9
+qwen38_27b,Qwen 3.8 27B,OVERALL,4B:gs,33.3,53.7,36.85,73.08
+qwen38_27b,Qwen 3.8 27B,single_hop,12B:mp,53.0,94.5,62.07,94.5
+qwen38_27b,Qwen 3.8 27B,parallel,12B:mp,85.5,98.0,85.5,99.0
+qwen38_27b,Qwen 3.8 27B,serial,12B:mp,10.0,14.0,11.74,51.62
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,12B:mp,2.0,6.5,7.65,48.54
+qwen38_27b,Qwen 3.8 27B,frames_hard,12B:mp,14.0,35.5,18.2,68.55
+qwen38_27b,Qwen 3.8 27B,OVERALL,12B:mp,32.9,49.7,37.03,72.44
+qwen38_27b,Qwen 3.8 27B,single_hop,12B:ms,50.5,89.5,58.21,89.5
+qwen38_27b,Qwen 3.8 27B,parallel,12B:ms,89.5,93.5,89.5,96.75
+qwen38_27b,Qwen 3.8 27B,serial,12B:ms,27.0,39.0,30.49,65.46
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,12B:ms,4.5,12.0,5.76,42.5
+qwen38_27b,Qwen 3.8 27B,frames_hard,12B:ms,17.0,44.0,21.14,70.17
+qwen38_27b,Qwen 3.8 27B,OVERALL,12B:ms,37.7,55.6,41.02,72.88
+qwen38_27b,Qwen 3.8 27B,single_hop,12B:gp,52.5,92.5,61.2,92.5
+qwen38_27b,Qwen 3.8 27B,parallel,12B:gp,94.5,97.5,94.5,98.75
+qwen38_27b,Qwen 3.8 27B,serial,12B:gp,14.0,22.5,15.65,57.29
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,12B:gp,4.5,10.0,7.88,51.33
+qwen38_27b,Qwen 3.8 27B,frames_hard,12B:gp,16.0,51.0,20.89,76.39
+qwen38_27b,Qwen 3.8 27B,OVERALL,12B:gp,36.3,54.7,40.03,75.25
+qwen38_27b,Qwen 3.8 27B,single_hop,12B:gs,49.0,85.0,57.01,85.0
+qwen38_27b,Qwen 3.8 27B,parallel,12B:gs,91.0,97.5,91.0,98.75
+qwen38_27b,Qwen 3.8 27B,serial,12B:gs,25.5,34.5,28.12,63.08
+qwen38_27b,Qwen 3.8 27B,hybrid_dag,12B:gs,6.0,16.5,8.45,51.25
+qwen38_27b,Qwen 3.8 27B,frames_hard,12B:gs,22.5,49.0,27.9,76.92
+qwen38_27b,Qwen 3.8 27B,OVERALL,12B:gs,38.8,56.5,42.5,75.0
+POOLED_ALL,3モデル平均 (Pooled),single_hop,SA(k=3),53.33,94.5,62.67,94.5
+POOLED_ALL,3モデル平均 (Pooled),parallel,SA(k=3),85.5,89.5,85.5,94.75
+POOLED_ALL,3モデル平均 (Pooled),serial,SA(k=3),7.83,9.0,8.69,40.08
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,SA(k=3),0.5,1.0,1.75,27.04
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,SA(k=3),8.33,18.0,11.49,55.29
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,SA(k=3),31.1,42.4,34.02,62.33
+POOLED_ALL,3モデル平均 (Pooled),single_hop,SA(k=6),55.17,97.0,63.99,97.0
+POOLED_ALL,3モデル平均 (Pooled),parallel,SA(k=6),90.83,96.0,90.83,98.0
+POOLED_ALL,3モデル平均 (Pooled),serial,SA(k=6),9.17,12.5,10.33,44.21
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,SA(k=6),0.17,2.0,1.23,32.79
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,SA(k=6),13.17,41.5,17.51,71.35
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,SA(k=6),33.7,49.8,36.78,68.67
+POOLED_ALL,3モデル平均 (Pooled),single_hop,4B:mp,50.17,94.33,57.53,94.33
+POOLED_ALL,3モデル平均 (Pooled),parallel,4B:mp,74.17,98.17,74.2,99.08
+POOLED_ALL,3モデル平均 (Pooled),serial,4B:mp,7.33,12.33,10.5,49.49
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,4B:mp,0.67,6.5,4.33,47.31
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,4B:mp,12.67,38.0,17.34,69.93
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,4B:mp,29.0,49.87,32.78,72.03
+POOLED_ALL,3モデル平均 (Pooled),single_hop,4B:ms,48.0,90.83,54.28,90.83
+POOLED_ALL,3モデル平均 (Pooled),parallel,4B:ms,63.33,75.17,63.76,87.5
+POOLED_ALL,3モデル平均 (Pooled),serial,4B:ms,18.0,26.83,21.25,54.81
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,4B:ms,4.83,11.5,7.73,44.03
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,4B:ms,10.17,37.67,14.64,67.44
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,4B:ms,28.87,48.4,32.33,68.92
+POOLED_ALL,3モデル平均 (Pooled),single_hop,4B:gp,47.5,91.83,54.99,91.83
+POOLED_ALL,3モデル平均 (Pooled),parallel,4B:gp,79.17,96.83,79.17,98.42
+POOLED_ALL,3モデル平均 (Pooled),serial,4B:gp,11.0,20.67,14.1,56.14
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,4B:gp,1.67,11.17,4.83,52.21
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,4B:gp,12.67,50.83,18.41,77.25
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,4B:gp,30.4,54.27,34.3,75.17
+POOLED_ALL,3モデル平均 (Pooled),single_hop,4B:gs,46.17,85.33,53.14,85.33
+POOLED_ALL,3モデル平均 (Pooled),parallel,4B:gs,79.0,96.83,79.0,98.33
+POOLED_ALL,3モデル平均 (Pooled),serial,4B:gs,17.0,25.17,19.24,54.33
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,4B:gs,3.83,13.83,6.12,49.93
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,4B:gs,15.0,46.0,19.55,74.24
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,4B:gs,32.2,53.43,35.41,72.43
+POOLED_ALL,3モデル平均 (Pooled),single_hop,12B:mp,52.33,94.33,61.23,94.33
+POOLED_ALL,3モデル平均 (Pooled),parallel,12B:mp,86.33,98.17,86.33,99.08
+POOLED_ALL,3モデル平均 (Pooled),serial,12B:mp,8.83,12.33,11.34,49.49
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,12B:mp,1.33,6.5,4.62,47.31
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,12B:mp,13.33,38.0,17.87,69.93
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,12B:mp,32.43,49.87,36.28,72.03
+POOLED_ALL,3モデル平均 (Pooled),single_hop,12B:ms,52.33,90.5,59.6,90.5
+POOLED_ALL,3モデル平均 (Pooled),parallel,12B:ms,86.17,92.17,86.74,96.0
+POOLED_ALL,3モデル平均 (Pooled),serial,12B:ms,22.17,30.5,25.07,56.83
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,12B:ms,4.83,12.67,6.48,40.56
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,12B:ms,14.83,41.33,19.14,68.21
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,12B:ms,36.07,53.43,39.4,70.42
+POOLED_ALL,3モデル平均 (Pooled),single_hop,12B:gp,49.67,91.83,58.66,91.83
+POOLED_ALL,3モデル平均 (Pooled),parallel,12B:gp,89.67,96.83,89.67,98.42
+POOLED_ALL,3モデル平均 (Pooled),serial,12B:gp,11.0,20.67,12.77,56.21
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,12B:gp,2.83,11.17,5.5,52.21
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,12B:gp,13.5,51.0,18.94,77.33
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,12B:gp,33.33,54.3,37.11,75.2
+POOLED_ALL,3モデル平均 (Pooled),single_hop,12B:gs,45.83,83.5,53.39,83.5
+POOLED_ALL,3モデル平均 (Pooled),parallel,12B:gs,87.67,96.67,87.67,98.25
+POOLED_ALL,3モデル平均 (Pooled),serial,12B:gs,21.17,31.17,24.89,59.83
+POOLED_ALL,3モデル平均 (Pooled),hybrid_dag,12B:gs,5.67,16.33,8.4,50.04
+POOLED_ALL,3モデル平均 (Pooled),frames_hard,12B:gs,19.17,47.0,24.33,74.89
+POOLED_ALL,3モデル平均 (Pooled),OVERALL,12B:gs,35.9,54.93,39.74,73.3
